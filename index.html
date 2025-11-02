@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="styles/portfolio.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <section>
+    <div class="header">
+      <div class="taiwo">Taiwo Oyindun</div>
+      <div class="about">
+        <p class="content">About me</p> 
+        <p class="content">Services</p> 
+        <p class="content">Contact me</p>
+      </div>
+    </div>
+    <div class="intro-div">
+      <p class="hi">
+        Hi, I am <span class="taiwo-yusuf">Taiwo Oyindun</span>
+      </p>
+      <p class="frontend">Frontend Developer</p>
+      <div class="button-div">
+        <a href="FILES/Taiwo Yusuf (CV).pdf" download>
+          <button class="download-button">Download CV</button>
+        </a>
+        <a href="github.com/daprince11/"><button class="learn-button">Learn More</button></a>
+      </div>
+    </div>
+
+    <div class="my-image">
+      <img src="my image.png" class="image-me">
+    </div>
+  </section>
+
+  <section>
+    <p class="about-me">About</p>
+    <div class="about-me-details">
+        I'm Taiwo, a frontend developer with a passion 
+        for building responsive, user-friendly, and 
+        visually stunning web applications. With expertise 
+        in HTML, CSS, and JavaScript, I help businesses and 
+        individuals bring their digital vision to life. 
+        Let's collaborate to create a website that exceeds your 
+        expectations!
+    </div>
+    <div class="detail-div">
+      <div class="detail-box">
+        <img src="Group 14.png" class="image">
+        <p class="full-name">Full Name</p>
+        <p class="name-details">Taiwo Yusuf Oyindun</p>
+      </div>
+
+      <div class="detail-box">
+        <img src="Group 14.png" class="image">
+        <p class="full-name">Email Address</p>
+        <a href="taiwooyindun@gmail.com" class="name-details">taiwooyindun@gmail.com</a>
+      </div>
+      <div class="detail-box">
+        <img src="Group 14.png" class="image">
+        <p class="full-name">Linkedin</p>
+        <a href="https://www.linkedin.com/in/taiwo-yusuf-63b546374/"
+        class="name-details">
+          Taiwo Yusuf
+        </a>
+      </div>
+      <div class="detail-box">
+        <img src="Group 14.png" class="image">
+        <p class="full-name">Phone</p>
+        <p  class="name-details">+234-813-3978-758</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="about-me">What i do</p>
+    <div class="what-i-do-div">
+      <div class="service">
+        <img src="Vector.png" class="image-two">
+        <div class="web">Web <span class="development">Development</span></div>
+      </div>
+      <div class="service">
+        <img src="Vector2.png" class="image-two">
+        <div class="web">Graphics <span class="development">Design</span></div>
+      </div>
+    </div>
+  </section>
+  
+  <section>
+    <p class="about-me">My Skills</p>
+    <div class="skills-div">
+      <div class="skills">
+        <div class="percentage">
+          <img src="html-5_5968267.png" class="images">
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="percentage">
+          <img src="css-3_5968242.png" class="images">
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="percentage">
+          <img src="java-script_1199124.png" class="images">
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="percentage">
+          <img src="illustrator-draw_5968465.png" class="images">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="about-me">Get in touch</p>
+    <form class="contact" id="contact-form">
+      <div class="contact-div">
+        <input id="name" type="text" name="name" placeholder="Name" class="contact-inputs" required >
+        <input id="last-name" type="text" name="last-name" placeholder="Last Name" class="contact-inputs">
+      </div>
+      <div class="contact-div">
+        <input id="email" type="email" name="email" placeholder="Email" class="contact-inputs" required>
+        <input id="number" type="number" name="phone-number" placeholder="Phone Number" class="contact-inputs">
+      </div>
+      <div class="contact-div">
+        <textarea id="message" name="message" placeholder="Message" class="contact-inputs" required ></textarea>
+      </div>
+      <div class="button-div2">
+        <button type="submit">Submit now</button>
+        <p id="status"></p>
+      </div>
+    </form>
+  </section>
+  
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("GTE_w1SRyTqXLiObQ");
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

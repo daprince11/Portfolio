@@ -1,0 +1,551 @@
+body{
+  background-color: rgb(29, 28, 28);
+  color: white;
+  font-size: 18px;
+  margin: 0;
+  font-family: Roboto, sans-serif;
+  height: 100vh;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 35px;
+}
+.taiwo{
+  font-size: 23px;
+  font-weight: 500;
+  margin: 0;
+}
+.about{
+  font-size: 8px;
+  display: flex;
+  justify-content: space-between;
+  width: 150px;
+}
+.content:hover{
+  cursor: pointer;
+}
+.intro-div{
+  display: flex;
+  flex-direction: column;
+  margin-left: 80px;
+  margin-top: 80px;
+}
+.hi{
+  font-size: 20px;
+  margin: 0;
+  font-weight: bold;
+}
+.taiwo-yusuf{
+  display: block;
+}
+.frontend{
+  color: rgb(148, 147, 147);
+  font-size: 8px;
+}
+.button-div{
+  display: flex;
+}
+.download-button,
+.learn-button{
+  font-size: 8px;
+  color: white;
+  padding: 7px 12px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.download-button{
+  margin-right: 5px;
+  border: none;
+  background-color: rgb(8, 165, 92);
+}
+.download-button:active,
+.learn-button:active{
+  opacity: 0.4;
+}
+.download-button:hover{
+  background-color: rgb(237, 55, 55);
+}
+.learn-button{
+  border: 0.1px solid white;
+  background-color: transparent;
+}
+.learn-button:hover{
+  background-color: yellow;
+  color: black;
+  border-color: black;
+}
+.my-image{
+  width: 220px;
+  height: 220px;
+  position: absolute;
+  left: 330px;
+  top: 70px;
+  margin-top: 40px;
+}
+.image-me{
+height: 100%;
+width: 100%;
+object-fit: cover;
+border-radius: 50%;
+cursor: pointer;
+box-shadow: 0px 0px 10px 10px  rgba(75, 75, 75, 0.4);
+}
+.about-me{
+  text-align: center;
+  margin-top: 160px;
+  font-weight: bold;
+  font-size: 30px;
+}
+.about-me-details{
+  display: flex;
+  justify-content: center;
+  font-size: 12px;
+  margin: 0 auto 30px;
+  width: 600px;
+  padding: 8px;
+  text-align: center;
+}
+.detail-div{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.detail-box{
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  align-items: center;
+  padding: 0 10px;
+}
+.image{
+  width: 40px;
+  margin-bottom: 10px;
+}
+.full-name{
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0;
+  margin-bottom: 5px;
+}
+.name-details{
+  font-size: 12px;
+  margin: 0;
+  cursor: pointer;
+  color: white;
+}
+.name-details:hover{
+  color: rgb(210, 210, 210);
+}
+
+.what-i-do-div{
+  display: flex;
+  justify-content: space-around;
+}
+.service{
+  background-color: rgb(40, 40, 40);
+  display: flex;
+  flex-direction: column;
+  width: 180px;
+  padding: 20px;
+  cursor: pointer;
+}
+.service:hover,
+.service:active{
+  border-bottom: 2.5px solid rgb(48, 142, 64);
+}
+.image-two{
+  width: 40px;
+  margin-bottom: 15px;
+}
+.web{
+ color: rgb(87, 87, 87);
+ font-weight: bold;
+}
+.development{
+  display: block;
+  margin-top: 5px;
+}
+.skills-div{
+  background-color: rgb(40, 40, 40);
+  display: flex;
+  margin: 0 40px 30px;
+  justify-content: space-around;
+  padding: 20px 0;
+}
+.skills{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+}
+.percentage{
+  width: 40%
+}
+.images{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.skill{
+  font-size: 12px;
+  color: rgb(48, 142, 64);
+}
+.contact{
+  display: flex;
+  margin: 0 auto;
+  width: 60%;
+}
+.contact-div{
+  gap: 20px;
+  display: flex;
+  margin-bottom: 30px;
+}
+.contact-inputs{
+  background: none;
+  border: none;
+  border-bottom: 1px solid rgb(61, 61, 61);
+  height: 30px;
+  width: 80%;
+}
+.contact-inputs::placeholder{
+  font-size: 10px;
+  color: rgb(82, 82, 82);
+}
+.contact-inputs:focus{
+  color: white;
+}
+.contact-div textarea::placeholder{
+  padding: 5px;
+}
+.contact-div textarea{
+  border: 1px solid rgb(61, 61, 61);
+  flex: 1;
+}
+.contact button{
+  background-color: rgb(16, 201, 115);
+  border: none;
+  color: white;
+  font-size: 8px;
+  font-weight: 500;
+  padding: 8px 20px;
+  cursor: pointer;
+  width: 25%;
+}
+.contact{
+  display: flex;
+  flex-direction: column;
+}
+.button-div2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.contact p{
+  font-size: 10px;
+  margin: 0;
+  color: rgb(82, 82, 82)
+}
+
+
+
+@media (max-width: 650px) {
+  .taiwo,
+  .about-me{
+    font-size: 15px;
+  }
+  .header{
+    margin: 15px 25px;
+  }
+  .about{
+    font-size: 8px;
+    width: 150px;
+  }
+  .about-me{
+    margin-top: 80px;
+  }
+  .intro-div{
+    margin-left: 25px;
+    margin-top: 60px;
+  }
+  .hi{
+    font-size: 15px;
+  }
+  .frontend{
+    font-size: 6px;
+  }
+  .download-button,
+  .learn-button{
+      font-size: 6px;
+      padding: 5px 5px;
+      margin-right: 4px;
+  }
+  .about-me-details{
+    font-size: 9px;
+    padding: 0 10px;
+    text-align: center;
+    width: 300px;
+  }
+  .my-image{
+    width: 170px;
+    height: 170px;
+    position: absolute;
+    left: 160px;
+    top: 20px;
+  }
+  .image-me{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0px 0px 8px 8px  rgba(75, 75, 75, 0.4);
+  }
+  .detail-box{
+    display: flex;
+    flex-direction: column;
+    width: 90px;
+    align-items: center;
+    padding: 0 8px;
+  }
+  .image{
+    width: 30px;
+    margin-bottom: 10px;
+  }
+  .full-name{
+    font-weight: bold;
+    font-size: 10px;
+    margin: 0;
+    margin-bottom: 5px;
+  }
+  .name-details{
+    font-size: 6px;
+    margin: 0;
+  }
+  .service{
+    width: 80px;
+    padding: 10px;
+  }
+  .image-two{
+    width: 30px;
+    margin-bottom: 15px;
+  }
+  .web{
+    font-size: 14px;
+  }
+  .development{
+    margin-top: 3px;
+  }
+  .skills-div{
+    padding: 10px 0;
+  }
+  .percentage{
+    font-size: 15px;
+  }
+  .skill{
+    font-size: 8px;
+  }
+  .contact button{
+    font-size: 8px;
+    font-weight: 500;
+    padding: 8px 0px;
+    width: 25%;
+  }
+}
+
+
+
+@media(min-width:751px) and (max-width:999px){
+  .taiwo,
+  .about-me{
+    font-size: 35px;
+  }
+  .about{
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+  }
+   .intro-div{
+    margin-left: 100px;
+    margin-top: 90px;
+  }
+  .hi{
+    font-size: 30px;
+    margin: 0;
+    font-weight: bold;
+  }
+  .frontend{
+    font-size: 14px;
+  }
+  .download-button,
+  .learn-button{
+      font-size: 14px;
+      padding: 10px 15px;
+      margin-right: 10px;
+  }
+  .about-me-details{
+    font-size: 16px;
+    padding: 10px;
+    text-align: center;
+  }
+  .my-image{
+    width: 270px;
+    height: 270px;
+    position: absolute;
+    left: 420px;
+    top: 90px;
+  }
+  .image-me{
+    box-shadow: 0px 0px 15px 15px  rgba(75, 75, 75, 0.4);
+  }
+  .detail-box{
+    display: flex;
+    flex-direction: column;
+    width: 170px;
+    align-items: center;
+    padding: 0 12px;
+  }
+  .image{
+    width: 60px;
+    margin-bottom: 12px;
+  }
+  .full-name{
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 8px;
+  }
+  .name-details{
+    font-size: 15px;
+    margin: 0;
+  }
+  .what-i-do{
+    font-size: 25px;
+    margin-bottom: 50px;
+    margin-top: 60px;
+  }
+  .service{
+    width: 200px;
+    padding: 25px;
+  }
+  .image-two{
+    width: 50px;
+    margin-bottom: 18px;
+  }
+  .web{
+  font-size: 18px;
+  }
+  .development{
+    margin-top: 8px;
+  }
+  .skills-div{
+    padding: 30px 0;
+    margin: 0 70px 40px;
+  }
+  .percentage{
+    font-size: 45px;
+  }
+  .skill{
+    font-size: 18px;
+  }
+}
+
+
+ @media(min-width: 1000px) {
+  .taiwo,
+  .about-me{
+    font-size: 50px;
+  }
+  .about{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    width: 350px;
+  }
+  .intro-div{
+    margin-left: 120px;
+    margin-top: 100px;
+  }
+  .hi{
+    font-size: 50px;
+    margin: 0;
+    font-weight: bold;
+  }
+  .frontend{
+    font-size: 20px;
+  }
+  .download-button,
+  .learn-button{
+    font-size: 20px;
+    padding: 12px 17px;
+    margin-right: 15px;
+  }
+  .about-me-details{
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+    width: 700px;
+  }
+  .my-image{
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    left: 750px;
+    top: 90px;
+  }
+  .image-me{
+    box-shadow: 0px 0px 20px 20px  rgba(75, 75, 75, 0.4);
+  }
+  .detail-box{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    align-items: center;
+    padding: 0 15px;
+  }
+  .image{
+    width: 80px;
+    margin-bottom: 15px;
+  }
+  .full-name{
+    font-weight: bold;
+    font-size: 25px;
+    margin: 0;
+    margin-bottom: 12px;
+  }
+  .name-details{
+    font-size: 18px;
+    margin: 0;
+  }
+  .what-i-do{
+    font-size: 35px;
+    margin-bottom: 70px;
+    margin-top: 80px;
+  }
+  .service{
+    width: 280px;
+    padding: 30px;
+  }
+  .image-two{
+    width: 70px;
+    margin-bottom: 22px;
+  }
+  .web{
+  font-size: 25px;
+  }
+  .development{
+    margin-top: 10px;
+  }
+  .skills-div{
+    padding: 40px 0;
+    margin: 0 90px 60px
+  }
+  .percentage{
+    font-size: 55px;
+  }
+  .skill{
+    font-size: 25px;
+  }
+ }
